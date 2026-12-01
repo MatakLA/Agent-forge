@@ -4,6 +4,6 @@
   "private": true,
   "description": "Test-only: the property-based tests (tests/props.js, run by tests/test_props.sh) install fast-check with npm ci from the lockfile.",
   "dependencies": {
-    "fast-check": "4.10.2"
+    "fast-check": "4.11.0"
   }
 }
