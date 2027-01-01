@@ -34,7 +34,7 @@ jobs:
           persist-credentials: false
           ref: refs/tags/${{ inputs.tag }}
           path: src
-      - uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6 # v4.1.2
+      - uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
       - name: The tag is a release of this repository
         run: |
           case "$TAG" in v[0-9]*.[0-9]*.[0-9]*) ;; *) echo "::error::$TAG is not a release tag like v1.2.3"; exit 1 ;; esac
